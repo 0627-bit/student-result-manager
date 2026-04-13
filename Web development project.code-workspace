@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"name": "Web development project",
+			"path": "."
+		},
+		{
+			"name": "yt dsa",
+			"path": "../Users/Zenbook 14/Desktop/yt dsa"
+		},
+		{
+			"name": "html",
+			"path": "../Users/Zenbook 14/Desktop/html"
+		}
+	],
+	"settings": {
+		"files.exclude": {
+			"g++ code.cpp && ./a.exe": true
+		},
+		"liveServer.settings.multiRootWorkspaceName": "html"
+	}
+}
